@@ -1,0 +1,1008 @@
+/* RESET AND BASIC STYLING */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6ff;
+    color: #252b48;
+}
+
+/* NAVIGATION BAR */
+.navbar{
+    background-color: #252b48;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.nav-links a:hover,
+.nav-links a.active{
+    color: #a9b5ff;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(
+        120deg,
+        #252b48,
+        #536dfe
+    );
+    color: white;
+    min-height: 350px;
+    padding: 70px 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.hero-content {
+    max-width: 550px;
+}
+.hero h1{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+.hero h1 span{
+    color: #ffd166;
+
+}
+.hero p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.hero-image{
+    font-size: 130px;
+}
+/* BUTTON */
+.btn{
+    display: inline-block;
+    background-color: #ffd166;
+    color: #252b48;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+     font-weight: bold;
+}
+.btn:hover {
+    background-color: #ffbd39;
+}
+/* FEATURES SECTION */
+.features{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 50px 20px;
+    text-align: center;
+}
+.features h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.features-conatiner {
+    display: grid !important;
+    grid-template-columns: repeat(4, 230px);
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    width: 100%;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+.feature-card{
+    background-color: white;
+    min-height: 220px;
+    width: 230px;
+    padding: 25px 15px;
+    border-radius:border-box;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) #dddddd;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px; 
+}
+.feature-card h3{
+    margin-bottom: 12px;
+}
+.feature-card p{
+    color: #666;
+   line-height: 1.5;
+}
+.feature-card : hover{
+    transform : translateY(-5px);
+}
+/* HOW IT WORKS SECTION */
+.how-it-works {
+    text-align: center;
+    padding: 40px 20px;
+}
+.how-it-works h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.step{
+    background-color: #e5e9ff;
+    padding: 25px;
+    width: 200px;
+    border-radius: 10px;
+}
+.step h3{
+    color: #536dfe;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+/* FOOTER */
+footer {
+    background-color: #252b48;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding : 45px 20px;
+
+    }
+    .hero h1{
+        font-size: 32px;
+
+    }
+    .hero-image {
+        font-size: 90px;
+    }
+    
+}
+@media (max-width : 1050px){
+    .features-conatiner {
+        grid-template-columns: repeat(2, 230px);
+    }
+    
+}
+@media (max-width:550px){
+    .features-conatiner {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* KEYBOARD INTRODUCTION */
+.keyboard-intro {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #e5e9ff;
+}
+.keyboard-intro h1 {
+    font-size: 35px;
+    color: #252b48;
+    margin-bottom: 15px;
+}
+.keyboard-intro p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* VIRTUAL KEYBOARD */
+.keyboard-section {
+    text-align: center;
+    padding: 45px 20px;
+}
+.keyboard-section h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.keyboard-section > p {
+    margin-bottom: 25px;
+}
+.keyboard {
+    background-color: #252b48;
+    padding: 25px 15px;
+    border-radius: 12px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 5px 12px #cccccc;
+}
+.key-row {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-bottom: 10px;
+}
+.key {
+    background-color: #536dfe;
+    color: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0 3px 0 #3549c7;
+}
+.home-key {
+    background-color: #536dfe;
+    color: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0 3px 0 #d69e32;
+}
+.space-key{
+    width: 250px;
+}
+.keyboard-note {
+    margin-top: 18px;
+    color: #536dfe;
+    font-weight:bold ;
+}
+/* HOME ROW SECTION */
+.home-row-section {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #e5e9ff;
+}
+.home-row-section h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+. .home-row-section p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.home-row-card {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px auto;
+    flex-wrap: wrap;
+}
+.home-row-card span {
+    background-color: #536dfe;
+    color: white;
+    padding: 18px 22px;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* FINGER PLACEMENT SECTION */
+.finger-section {
+    padding: 45px 20px;
+    text-align: center;
+}
+.finger-section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.finger-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+.finger-card {
+    background-color: white;
+    width: 210px;
+    padding: 25px 15px;
+    border-radius:10px ;
+    box-shadow: 0 4px 10px #dddddd;
+}
+.finger-card h3 {
+    color: #536dfe;
+    margin-bottom: 12px;
+}
+.finger-card p {
+    color: #555;
+}
+/* TYPING TIPS */
+.typing-tips {
+    background-color: #e5e9ff;
+    padding: 40px 20px;
+}
+.typing-tips h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.typing-tips ul {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2;
+}
+/* NEXT PAGE BUTTON */
+.next-page {
+    text-align: center;
+    padding: 35px;
+}
+/* MOBILE REPONSIVE DESIGN */
+@media (max-width: 768px){
+    .keyboard {
+        overflow-x: auto;
+    }
+    .key-row {
+        gap: 4px;
+    }
+    .key {
+        min-width: 25px;
+        width: 8vw;
+        height: 38px;
+        font-size: 12px;
+
+    }
+    .space-key{
+        width: 150px;
+    }
+    .finger-card {
+        width: 90%;
+    }
+}
+/* LESSON INTROUCTION */
+.lesson-intro {
+    background-color: #e5e9ff;
+    text-align: center;
+    padding: 55px 20px;
+}
+.lesson-intro h1 {
+    font-size: 36px;
+    color: #252b48;
+    margin-bottom: 15px;
+}
+.lesson-intro p {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* DIFFICULTY LEVEL SECTION */
+.level-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+.level-section h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.level-container {
+    display: flex;
+    justify-content:center 
+    ;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+/* Level cards */
+.level-card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #dddddd;
+    transition: transform 0.3s ;
+}
+.level-card:hover {
+    transform: translate(-7px);
+}
+.level-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.level-card h3{
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+.level-card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+/* LESSON BUTTON */
+.lesson-btn {
+    display: inline-block;
+    background-color: #536dfe;
+    color: white;
+    padding : 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.lesson-btn:hover {
+    background-color: #3549c7;
+}
+/* WORD SENTENCE AND PARAGRAPH SECTIONS */
+.practice-section {
+    text-align: center;
+    padding: 45px 20px;
+
+}
+.practice-section: :nth-of-type(even){
+    background-color: #e5e9ff;
+}
+.practice-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.practice-card {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #dddddd;
+}
+.practice-card h3 {
+    color: #536dfe;
+    margin-bottom: 20px;
+}
+
+/* WORD PRACTICE */
+.word-list {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.word-list span {
+    background-color: #e5e9ff;
+    color: #252b48;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+/* SENTENCE PRACTICE */
+.sentence-list p{
+    background-color: #f2f5ff;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    color: #444;
+}
+/* PARAGRAPH PRACTICE */
+.sample-paragraph {
+    background-color: #f2f5ff;
+    padding: 22px;
+    border-radius: 8px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+    text-align: left;
+}
+/* TYPING TIPS */
+.lesson-tips {
+    background-color: #e5e9ff;
+    padding: 45px 20px;
+}
+.lesson-tips h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.lesson-tips ul {
+    max-width: 600px;
+    margin: auto;
+    line-height: 2;
+}
+/* NEXT PAGE SECTION */
+.lesson-next {
+    text-align: center;
+    padding: 50px 20px;
+}
+.lesson-next h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+.lesson-next p {
+    color: #666;
+    margin-bottom: 15px;
+}
+/* RESPONSIVE DESIGN */
+@media(max-width : 768px){
+    .lessson-intro h1 {
+        font-size: 28px;
+    }
+    .level-card {
+        width: 85%;
+        max-width: 350px;
+    }
+    .practice-card {
+        padding: 20px;
+    }
+    .word-list {
+        gap: 8px;
+    }
+}
+
+
+/* ============================= */
+/* PAGE 4 - TYPING TEST */
+/* ============================= */
+
+.test-intro {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+.test-intro h1 {
+    font-size: 36px;
+    color: #252b48;
+    margin-bottom: 12px;
+}
+
+.test-intro p {
+    font-size: 18px;
+    color: #666;
+}
+
+/* Main Test Container */
+
+.test-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.test-card {
+    background-color: white;
+    width: 850px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.test-card h2 {
+    color: #252b48;
+    margin-bottom: 15px;
+}
+
+.test-instruction {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Timer */
+
+.timer-box {
+    background-color: #e5e9ff;
+    width: 150px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.timer-box span {
+    color: #536dfe;
+    font-size: 14px;
+}
+
+.timer-box h2 {
+    font-size: 40px;
+    color: #252b48;
+    margin: 5px 0;
+}
+
+/* Paragraph */
+
+.paragraph-box {
+    background-color: #f4f6ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 25px 0;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Typing Area */
+
+#typingArea {
+    width: 100%;
+    height: 140px;
+    padding: 15px;
+    border: 2px solid #536dfe;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+    outline: none;
+}
+
+#typingArea:focus {
+    border-color: #252b48;
+}
+
+#typingArea:disabled {
+    background-color: #eeeeee;
+    cursor: not-allowed;
+}
+
+/* Buttons */
+
+.test-buttons {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.test-btn,
+.restart-btn {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+}
+
+.test-btn {
+    background-color: #536dfe;
+}
+
+.restart-btn {
+    background-color: #252b48;
+}
+
+.test-btn:hover {
+    background-color: #354ac7;
+}
+
+.restart-btn:hover {
+    background-color: #41496d;
+}
+
+.test-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Results */
+
+.result-heading {
+    margin-top: 30px;
+}
+
+.result-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.result-box {
+    background-color: #e5e9ff;
+    padding: 20px 10px;
+    border-radius: 10px;
+}
+
+.result-box h3 {
+    font-size: 28px;
+    color: #536dfe;
+    margin-bottom: 8px;
+}
+
+.result-box p {
+    font-size: 14px;
+    color: #252b48;
+}
+
+.test-message {
+    margin-top: 25px;
+    color: #536dfe;
+    font-weight: bold;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .test-card {
+        padding: 20px;
+    }
+
+    .test-intro h1 {
+        font-size: 28px;
+    }
+
+    .result-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .paragraph-box {
+        font-size: 15px;
+    }
+}
+
+ 
+/* =================================
+   ABOUT PAGE
+================================= */
+
+
+/* ABOUT HERO SECTION */
+
+.about-hero {
+    background: linear-gradient(135deg, #101d3a, #243e70);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about-hero h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.about-hero span {
+    color: #f4b942;
+}
+
+.about-hero p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* ABOUT INTRODUCTION */
+
+.about-intro {
+    background: #f8f3e9;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about-intro h2 {
+    color: #172747;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-intro p {
+    max-width: 850px;
+    margin: auto;
+    color: #444;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+
+/* OBJECTIVES SECTION */
+
+.objectives {
+    background: #e9eef7;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.objectives h2 {
+    color: #172747;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.objective-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.objective-card {
+    background: white;
+    width: 250px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.objective-card:hover {
+    transform: translateY(-6px);
+}
+
+.objective-card h3 {
+    color: #1d3764;
+    margin-bottom: 15px;
+}
+
+.objective-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* WEBSITE FEATURES SECTION */
+
+.website-features {
+    background: #f8f3e9;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.website-features h2 {
+    color: #172747;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.about-card {
+    background: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+}
+
+.emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-card h3 {
+    color: #1d3764;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* BENEFITS SECTION */
+
+.benefits {
+    background: #e9eef7;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.benefits h2 {
+    color: #172747;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.benefit-list {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+.benefit-list p {
+    font-size: 17px;
+    color: #333;
+    margin: 15px 0;
+}
+
+
+/* THANK YOU SECTION */
+
+.thank-you {
+    background: #172747;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.thank-you h1 {
+    color: #f4b942;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.thank-you h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.thank-you p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #101d3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .about-hero h1 {
+        font-size: 29px;
+    }
+
+    .objective-container,
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .objective-card,
+    .about-card {
+        width: 85%;
+    }
+
+    .about-intro p {
+        font-size: 15px;
+    }
+
+    .thank-you h1 {
+        font-size: 34px;
+    }
+
+}
