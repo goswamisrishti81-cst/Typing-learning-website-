@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Test - Typing Master</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">⌨ Typing Master</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="keyboard.html">Keyboard</a></li>
+            <li><a href="lessons.html">Lessons</a></li>
+            <li><a href="test.html" class="active">Typing Test</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Heading -->
+    <section class="test-intro">
+        <h1>Typing Speed Test</h1>
+        <p>Test your typing speed and improve your accuracy!</p>
+    </section>
+
+    <!-- Main Typing Test -->
+    <section class="test-container">
+
+        <div class="test-card">
+
+            <h2>60-Second Typing Challenge</h2>
+
+            <p class="test-instruction">
+                Click on Start Test and type the paragraph
+                shown below before the timer ends.
+            </p>
+
+            <!-- Timer -->
+            <div class="timer-box">
+                <span>Time Left</span>
+                <h2 id="timer">60</h2>
+                <span>Seconds</span>
+            </div>
+
+            <!-- Text to Type -->
+            <div class="paragraph-box">
+                <p id="textToType">
+                    Learning to type is an important computer skill.
+                    Regular practice helps us improve our typing speed
+                    and accuracy. We should always focus on correct
+                    finger placement and avoid looking at the keyboard.
+                </p>
+            </div>
+
+            <!-- Typing Area -->
+            <textarea
+                id="typingArea"
+                placeholder="Click Start Test to begin typing..."
+                disabled
+            ></textarea>
+
+            <!-- Buttons -->
+            <div class="test-buttons">
+                <button id="startBtn" class="test-btn">
+                    Start Test
+                </button>
+
+                <button id="restartBtn" class="restart-btn">
+                    Restart
+                </button>
+            </div>
+
+            <!-- Results -->
+            <h2 class="result-heading">Your Results</h2>
+
+            <div class="result-container">
+
+                <div class="result-box">
+                    <h3 id="wpm">0</h3>
+                    <p>WPM</p>
+                </div>
+
+                <div class="result-box">
+                    <h3 id="accuracy">0%</h3>
+                    <p>Accuracy</p>
+                </div>
+
+                <div class="result-box">
+                    <h3 id="correct">0</h3>
+                    <p>Correct Characters</p>
+                </div>
+
+                <div class="result-box">
+                    <h3 id="incorrect">0</h3>
+                    <p>Incorrect Characters</p>
+                </div>
+
+            </div>
+
+            <p id="message" class="test-message">
+                Press Start Test when you are ready!
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Typing Master | Practice Makes Perfect</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
